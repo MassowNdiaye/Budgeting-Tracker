@@ -1,0 +1,271 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+main {
+  background: linear-gradient(220deg, #d5e9ea, #ffffff);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+header .nav-bar {
+  background-color: #6ce5e8;
+  display: flex;
+  justify-content: space-between;
+}
+header h1 {
+  margin: 20px;
+  font-size: 20px;
+  font-weight: normal;
+  color: #fff;
+}
+header .fa-regular {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 30px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.overview-container {
+  background-color: #6ce5e8;
+  display: flex;
+  flex-direction: column;
+  margin: 25px 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+.overview-container .box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.overview-container .budget-box {
+  padding: 0px 0px 25px 0px;
+}
+.overview-container h2 {
+  color: black;
+  font-size: 20px;
+  font-weight: normal;
+  margin: 0;
+}
+.overview-container span {
+  background-color: #fafafa;
+  padding: 10px;
+  width: 70%;
+  border-radius: 10px;
+  font-size: 20px;
+  text-align: center;
+}
+.overview-container p {
+  margin: 25px 0px 5px 0;
+  font-size: 16px;
+}
+.overview-container #totalIncome {
+  color: green;
+}
+.overview-container #totalExpense {
+  color: red;
+}
+
+.chart-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.chart-container #budgetChart {
+  margin: 20px auto;
+  display: block;
+  max-width: 280px;
+}
+.chart-container #budgetChart #chart-title {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50px;
+}
+.buttons button {
+  font-size: 16px;
+  border-radius: 40px;
+  width: 230px;
+  padding: 10px;
+  color: #fafafa;
+  cursor: pointer;
+}
+.buttons #addIncomeBtn {
+  background-color: #7ed957;
+  border: none;
+}
+.buttons #addExpenseBtn {
+  background-color: #ff5757;
+  border: none;
+  margin-top: 10px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+.modal .modal-content {
+  background: #fff;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+  position: relative;
+}
+.modal .close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.lists {
+  display: block;
+  margin: 40px 20px 40px 20px;
+  gap: 20px;
+  margin-top: 10px;
+}
+.lists .income-list-container {
+  width: 100%;
+  margin-bottom: 20px;
+  border: #7ed957 2px solid;
+  padding-top: 10px;
+}
+.lists .expense-list-container {
+  width: 100%;
+  border: #ff5757 2px solid;
+  padding-top: 10px;
+}
+.lists h3 {
+  color: black;
+  margin: 0;
+  text-align: center;
+  font-weight: normal;
+}
+.lists ul {
+  list-style-type: none;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+.lists li {
+  display: flex;
+  justify-content: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #ddd;
+}
+.lists p {
+  text-align: center;
+}
+
+footer {
+  background-color: #6ce5e8;
+  text-align: center;
+  padding: 10px 0px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+}
+footer ul {
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  padding: 15px;
+  margin: 0;
+  gap: 30px;
+}
+footer a {
+  color: black;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 800px) {
+  .overview-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 40px 40px 60px 40px;
+    margin: 40px 30px;
+  }
+  .overview-container .box {
+    padding: 0 10px;
+    margin: 20px 80px;
+  }
+  .overview-container p {
+    font-size: 20px;
+  }
+  .overview-container span {
+    font-size: 24px;
+    margin-top: 20px;
+    padding: 20px;
+    width: 100%;
+  }
+  .budget-overview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+  }
+  .budget-overview .chart-container {
+    margin: 0;
+    margin-right: 150px;
+  }
+  .buttons button {
+    font-size: 20px;
+    border-radius: 40px;
+    width: 260px;
+    padding: 10px;
+    color: #fafafa;
+    cursor: pointer;
+  }
+  .lists p {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  .lists .lists-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+  }
+  .lists .lists-container .income-list-container,
+  .lists .lists-container .expense-list-container {
+    width: 50%;
+    margin-bottom: 0;
+  }
+  .lists .lists-container h3 {
+    font-size: 20px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

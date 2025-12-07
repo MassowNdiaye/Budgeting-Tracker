@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>TrackMyMoney</title>
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <h1>TrackMyMoney</h1>
+        <i class="fa-regular fa-user"></i>
+      </div>
+    </header>
+
+    <main>
+      <section class="overview-container">
+        <!-- Total income -->
+        <div class="box income-box">
+          <p>Total Income:</p>
+          <span id="totalIncome">$0</span>
+        </div>
+        <!-- Total Expense -->
+        <div class="box expense-box">
+          <p>Total Expense:</p>
+          <span id="totalExpense">$0</span>
+        </div>
+        <!-- Total Budget -->
+        <div class="box budget-box">
+          <p>Total Budget:</p>
+          <span id="budget">$0</span>
+        </div>
+      </section>
+
+      <section class="budget-overview">
+        <!-- Chart -->
+        <div class="chart-container">
+          <p id="chart-title">Chart (Total Income - Total Expenses)</p>
+          <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+          <canvas id="budgetChart" width="300px" height="300px"></canvas>
+          <p id="budgetText"></p>
+        </div>
+
+        <!-- Transaction buttons and popup -->
+          <!-- Buttons -->
+          <div class="buttons">
+            <p>Add your Incomes / Expenses</p>
+            <button id="addIncomeBtn">+ ADD INCOME</button>
+            <button id="addExpenseBtn">+ ADD EXPENSE</button>
+          </div>
+
+          <!-- Popup window-->
+          <div id="transactionModal" class="modal">
+            <div class="modal-content">
+              <span class="close">x</span>
+
+              <h2 id="modalTitle">Add Transaction</h2>
+
+              <form id="transactionForm">
+                <label>Amount:</label>
+                <input type="number" id="amount" required /><br />
+
+                <label>Category:</label>
+                <input type="text" id="category" required />
+
+                <label>Description:</label>
+                <textarea id="description"></textarea>
+
+                <button type="submit" id="submitBtn">Save</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+     <!-- Income and Expense lists -->
+      <div class="lists">
+        <p>Income and expense list</p>
+        <div class="lists-container">
+          <!-- Income list -->
+          <div class="income-list-container">
+            <h3>Incomes </h3>
+            <ul id="incomeList"></ul>
+          </div>
+          <!-- Expense list -->
+          <div class="expense-list-container">
+            <h3>Expenses</h3>
+            <ul id="expenseList"></ul>
+          </div>
+        </div>
+      </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="foot-link">
+        <ul>
+          <li><a href="">Portfolio</a></li>
+          <li><a href="https://www.linkedin.com/in/elhadji-massow-ndiaye-b11397299/e">Linkedln</a></li>
+          <li><a href="https://github.com/MassowNdiaye">GitHub</a></li>
+        </ul>
+        <p>© 2025 TrackMyMoney. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
