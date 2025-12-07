@@ -144,7 +144,7 @@ const ctx = document.getElementById("budgetChart");
 const budgetChart = new Chart(ctx, {
   type: "doughnut",
   data: {
-    labels: ["Spent", "Available"],
+    labels: ["Income", "Expense"],
     datasets: [
       {
         data: [200, 800], // Initial casual data
